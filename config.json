@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "adUnits": {
+    "appOpen": "ca-app-pub-xxxxxxxxxxxxxxxx/aaaaaaaaaa",
+    "banner": "ca-app-pub-xxxxxxxxxxxxxxxx/bbbbbbbbbb",
+    "interstitial": "ca-app-pub-xxxxxxxxxxxxxxxx/cccccccccc"
+  },
+  "texts": {
+    "menu": [
+      { "title": "Pinjol Cepat Cair", "target": "guide" },
+      { "title": "Tips Pasti Cair", "target": "guide" },
+      { "title": "Tata Cara Pengajuan", "target": "guide" },
+      { "title": "Ciri Pinjol Ilegal", "target": "warning" },
+      { "title": "FAQ", "target": "faq" }
+    ],
+    "guide": [
+      "Verifikasi legalitas penyedia (terdaftar & diawasi OJK).",
+      "Pahami syarat: bunga, biaya, denda.",
+      "Hitung kemampuan bayar sebelum ajukan."
+    ],
+    "warning": [
+      "Tidak terdaftar di OJK.",
+      "Janji instan tanpa verifikasi.",
+      "Biaya tidak wajar; penagihan intimidatif."
+    ],
+    "faq": [
+      { "q": "Apa itu pinjaman online?", "a": "Pengajuan & pencairan via online." },
+      { "q": "Bagaimana memilih yang aman?", "a": "Cek OJK, transparansi biaya, CS mudah dihubungi." }
+    ]
+  }
+}
